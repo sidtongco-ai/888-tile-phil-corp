@@ -1,0 +1,6 @@
+{
+  "name": "Tile Express Shop - 888 Team Ortigas Lead Portal",
+  "description": "Construction lead portal for Metro Manila, Central, Southern, and Northern Luzon, targeting tile finishing opportunities for 2026-2027.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
